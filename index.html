@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Materi Bahasa Indonesia Kelas 6</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#eef5ff;
+color:#222;
+line-height:1.8;
+}
+
+header{
+background:linear-gradient(135deg,#0066ff,#00bfff);
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:45px;
+}
+
+header p{
+font-size:20px;
+margin-top:15px;
+}
+
+nav{
+position:sticky;
+top:0;
+background:white;
+padding:15px;
+display:flex;
+justify-content:center;
+gap:20px;
+box-shadow:0 3px 10px rgba(0,0,0,.2);
+z-index:999;
+}
+
+nav a{
+text-decoration:none;
+font-weight:bold;
+color:#0066ff;
+}
+
+nav a:hover{
+color:#ff6600;
+}
+
+.hero img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:40px 0;
+}
+
+.card{
+background:white;
+padding:30px;
+margin-bottom:30px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h2{
+color:#0066ff;
+margin-bottom:20px;
+}
+
+.card img{
+width:100%;
+border-radius:15px;
+margin:20px 0;
+}
+
+footer{
+background:#0066ff;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+background:#0066ff;
+color:white;
+border-radius:8px;
+cursor:pointer;
+margin-top:20px;
+}
+
+button:hover{
+background:#0044cc;
+}
+
+#topBtn{
+display:none;
+position:fixed;
+bottom:20px;
+right:20px;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+}
+
+.dark{
+background:#111;
+color:white;
+}
+
+.dark .card{
+background:#222;
+color:white;
+}
+
+.dark nav{
+background:#222;
+}
+
+.dark nav a{
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📚 Materi Bahasa Indonesia Kelas 6</h1>
+
+<p>
+Website pembelajaran lengkap mengenai Teks Deskripsi, Observasi, Eksplanasi,
+Persuasif, Prosedur, Diskusi, Debat, serta Kaidah Bahasa Indonesia.
+</p>
+
+<button onclick="darkMode()">🌙 Dark Mode</button>
+
+</header>
+
+<nav>
+
+<a href="#deskripsi">Deskripsi</a>
+
+<a href="#observasi">Observasi</a>
+
+<a href="#eksplanasi">Eksplanasi</a>
+
+<a href="#persuasif">Persuasif</a>
+
+<a href="#prosedur">Prosedur</a>
+
+<a href="#diskusi">Diskusi</a>
+
+<a href="#kaidah">Kaidah</a>
+
+</nav>
+
+<section class="hero">
+
+<img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=1200" alt="Belajar">
+
+</section>
+
+<div class="container">
+
+<div class="card" id="deskripsi">
+
+<h2>📖 Teks Deskripsi</h2>
+
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200">
+
+<p>
+
+Teks deskripsi merupakan teks yang bertujuan menggambarkan suatu objek,
+tempat, suasana, hewan, tumbuhan, maupun seseorang secara rinci sehingga
+pembaca dapat membayangkan objek tersebut seolah-olah melihatnya secara
+langsung.
+
+Melalui teks deskripsi, penulis menggunakan kata-kata yang jelas, rinci,
+dan menarik agar pembaca dapat merasakan keadaan sebenarnya.
+
+Contoh objek yang dapat dideskripsikan antara lain sekolah, rumah,
+pantai, gunung, perpustakaan, taman, hingga tokoh terkenal.
+
+Ciri-ciri teks deskripsi:
+
+✔ Menggambarkan objek secara rinci.
+
+✔ Banyak menggunakan kata sifat.
+
+✔ Membuat pembaca seolah melihat sendiri.
+
+✔ Menggunakan bahasa yang jelas.
+
+</p>
+
+</div>
+
+</div>
+
+<button id="topBtn" onclick="atas()">⬆</button>
+
+<footer>
+
+<h2>Materi Bahasa Indonesia Kelas 6</h2>
+
+<p>Website Edukasi © 2026</p>
+
+</footer>
+
+<script>
+
+function darkMode(){
+document.body.classList.toggle("dark");
+}
+
+let btn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.documentElement.scrollTop>300){
+btn.style.display="block";
+}else{
+btn.style.display="none";
+}
+
+}
+
+function atas(){
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html><!-- ================= OBSERVASI ================= -->
+
+<div class="card" id="observasi">
+
+<h2>🔍 Teks Observasi</h2>
+
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200" alt="Observasi">
+
+<p>
+
+Teks observasi adalah teks yang berisi hasil pengamatan terhadap suatu objek
+secara langsung. Pengamatan dilakukan dengan teliti sehingga informasi yang
+ditulis berdasarkan fakta, bukan hasil khayalan atau pendapat pribadi.
+
+Tujuan teks observasi adalah memberikan informasi yang benar, jelas, dan
+mudah dipahami oleh pembaca. Oleh karena itu, penulis harus memperhatikan
+objek yang diamati secara cermat sebelum menuliskan hasilnya.
+
+Objek yang diamati dapat berupa hewan, tumbuhan, lingkungan sekolah,
+tempat wisata, benda, kegiatan manusia, maupun fenomena alam.
+
+</p>
+
+<h3>Ciri-Ciri Teks Observasi</h3>
+
+<ul>
+
+<li>✅ Berdasarkan fakta hasil pengamatan.</li>
+
+<li>✅ Disusun secara sistematis.</li>
+
+<li>✅ Menggunakan bahasa baku.</li>
+
+<li>✅ Bersifat objektif.</li>
+
+<li>✅ Menjelaskan objek secara lengkap.</li>
+
+</ul>
+
+<h3>Struktur</h3>
+
+<ol>
+
+<li>Pernyataan umum.</li>
+
+<li>Deskripsi bagian.</li>
+
+<li>Deskripsi manfaat atau kesimpulan.</li>
+
+</ol>
+
+<h3>Contoh</h3>
+
+<p>
+
+Perpustakaan sekolah merupakan tempat yang menyediakan berbagai macam buku
+pelajaran, novel, ensiklopedia, dan buku pengetahuan lainnya. Ruangan
+perpustakaan tertata rapi sehingga siswa merasa nyaman saat membaca.
+Selain itu, perpustakaan memiliki petugas yang membantu siswa mencari buku.
+Keberadaan perpustakaan sangat penting karena dapat meningkatkan minat baca
+dan menambah wawasan.
+
+</p>
+
+</div>
+
+<!-- ================= EKSPLANASI ================= -->
+
+<div class="card" id="eksplanasi">
+
+<h2>🌍 Teks Eksplanasi</h2>
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200" alt="Eksplanasi">
+
+<p>
+
+Teks eksplanasi adalah teks yang menjelaskan bagaimana suatu proses terjadi
+dan mengapa suatu peristiwa dapat terjadi. Peristiwa tersebut dapat berupa
+fenomena alam, sosial, maupun ilmu pengetahuan.
+
+Melalui teks eksplanasi, pembaca dapat memahami hubungan sebab-akibat suatu
+peristiwa sehingga memperoleh pengetahuan baru.
+
+Contoh fenomena yang dapat dijelaskan adalah hujan, gunung meletus,
+pelangi, banjir, gempa bumi, proses fotosintesis, dan siklus air.
+
+</p>
+
+<h3>Struktur</h3>
+
+<ol>
+
+<li>Pernyataan umum.</li>
+
+<li>Urutan proses.</li>
+
+<li>Penutup atau interpretasi.</li>
+
+</ol>
+
+<h3>Ciri-Ciri</h3>
+
+<ul>
+
+<li>✔ Menjelaskan proses terjadinya sesuatu.</li>
+
+<li>✔ Mengandung hubungan sebab-akibat.</li>
+
+<li>✔ Menggunakan bahasa ilmiah sederhana.</li>
+
+<li>✔ Berdasarkan fakta.</li>
+
+</ul>
+
+<h3>Contoh Singkat</h3>
+
+<p>
+
+Hujan terjadi karena panas matahari menguapkan air di laut, sungai, dan
+danau. Uap air naik ke atmosfer lalu mengalami pendinginan sehingga berubah
+menjadi titik-titik air. Titik-titik air berkumpul membentuk awan. Ketika
+awan sudah terlalu berat, air akan jatuh ke permukaan bumi sebagai hujan.
+
+</p>
+
+</div>
+
+<!-- ================= FITUR SEARCH ================= -->
+
+<div class="card">
+
+<h2>🔎 Cari Materi</h2>
+
+<input
+id="search"
+type="text"
+placeholder="Cari materi..."
+style="width:100%;padding:15px;font-size:18px;border-radius:10px;border:2px solid #0066ff;">
+
+<p id="hasil" style="margin-top:20px;font-weight:bold;color:#0066ff;"></p>
+
+</div><!-- ===================== TEKS PERSUASIF ===================== -->
+
+<div class="card" id="persuasif">
+
+<h2>📝 Teks Persuasif</h2>
+
+<img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1200" alt="Teks Persuasif">
+
+<p>
+
+Teks persuasif adalah teks yang bertujuan mengajak, membujuk, atau
+meyakinkan pembaca agar melakukan suatu tindakan yang dianggap baik.
+Ajakan tersebut disampaikan dengan alasan yang logis, data, dan bahasa
+yang sopan sehingga pembaca merasa terdorong untuk mengikuti pesan yang
+disampaikan.
+
+Dalam kehidupan sehari-hari, teks persuasif sering dijumpai pada
+poster, iklan layanan masyarakat, pidato, kampanye kebersihan,
+kampanye hemat energi, serta ajakan menjaga lingkungan.
+
+</p>
+
+<h3>Tujuan</h3>
+
+<ul>
+
+<li>✅ Mengajak melakukan hal positif.</li>
+
+<li>✅ Memberikan motivasi kepada pembaca.</li>
+
+<li>✅ Menumbuhkan kesadaran terhadap suatu masalah.</li>
+
+<li>✅ Meyakinkan pembaca melalui alasan yang logis.</li>
+
+</ul>
+
+<h3>Contoh</h3>
+
+<p>
+
+Mari kita menjaga kebersihan sekolah. Lingkungan yang bersih membuat
+proses belajar menjadi lebih nyaman, sehat, dan menyenangkan. Mulailah
+dari hal sederhana, seperti membuang sampah pada tempatnya dan
+membersihkan kelas setiap hari.
+
+</p>
+
+</div>
+
+<!-- ===================== TEKS PROSEDUR ===================== -->
+
+<div class="card" id="prosedur">
+
+<h2>📋 Teks Prosedur</h2>
+
+<img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?w=1200" alt="Teks Prosedur">
+
+<p>
+
+Teks prosedur adalah teks yang menjelaskan langkah-langkah melakukan
+atau membuat sesuatu secara berurutan. Urutan tersebut harus jelas agar
+hasil yang diperoleh sesuai dengan tujuan.
+
+Teks prosedur banyak digunakan dalam kehidupan sehari-hari, misalnya
+cara membuat makanan, cara menggunakan alat, cara mencuci tangan,
+hingga cara menanam tanaman.
+
+</p>
+
+<h3>Struktur</h3>
+
+<ol>
+
+<li>Tujuan.</li>
+
+<li>Alat dan bahan (jika diperlukan).</li>
+
+<li>Langkah-langkah.</li>
+
+<li>Penutup.</li>
+
+</ol>
+
+<h3>Contoh</h3>
+
+<p>
+
+Cara mencuci tangan yang benar:
+
+1. Basahi tangan dengan air bersih.
+
+2. Gunakan sabun secukupnya.
+
+3. Gosok seluruh bagian tangan selama minimal 20 detik.
+
+4. Bilas menggunakan air mengalir.
+
+5. Keringkan menggunakan handuk bersih atau tisu.
+
+</p>
+
+</div>
+
+<!-- ===================== FAKTA MENARIK ===================== -->
+
+<div class="card">
+
+<h2>💡 Fakta Menarik Bahasa Indonesia</h2>
+
+<ul>
+
+<li>Bahasa Indonesia berasal dari bahasa Melayu.</li>
+
+<li>Digunakan oleh lebih dari 270 juta penduduk Indonesia.</li>
+
+<li>Memiliki ribuan kosakata yang terus berkembang.</li>
+
+<li>Diperingati setiap tanggal 28 Oktober melalui Sumpah Pemuda.</li>
+
+<li>Menjadi salah satu bahasa yang dipelajari di berbagai negara.</li>
+
+</ul>
+
+</div>
+
+<!-- ===================== KUIS ===================== -->
+
+<div class="card">
+
+<h2>🎓 Kuis Singkat</h2>
+
+<p>Apa tujuan utama teks persuasif?</p>
+
+<button onclick="cek('a')">Mengajak Pembaca</button>
+
+<button onclick="cek('b')">Menceritakan Pengalaman</button>
+
+<button onclick="cek('c')">Menghibur</button>
+
+<h3 id="jawaban"></h3>
+
+</div>function cek(j){
+
+if(j=="a"){
+document.getElementById("jawaban").innerHTML="✅ Benar! Teks persuasif bertujuan mengajak atau membujuk pembaca.";
+}else{
+document.getElementById("jawaban").innerHTML="❌ Jawaban kurang tepat. Coba lagi!";
+}
+
+}<!-- ===================== DISKUSI DAN DEBAT ===================== -->
+
+<div class="card" id="diskusi">
+
+<h2>💬 Diskusi dan Debat</h2>
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200" alt="Diskusi">
+
+<p>
+
+Diskusi adalah kegiatan bertukar pikiran antara dua orang atau lebih untuk
+membahas suatu masalah dan mencari solusi terbaik. Dalam diskusi, setiap
+peserta memiliki kesempatan untuk menyampaikan pendapat dengan sopan,
+mendengarkan pendapat orang lain, serta menghargai perbedaan.
+
+Debat adalah kegiatan adu pendapat antara dua pihak yang memiliki pandangan
+berbeda terhadap suatu topik. Meskipun berbeda pendapat, peserta debat harus
+tetap menggunakan bahasa yang santun, memberikan alasan yang logis, dan tidak
+menyinggung perasaan orang lain.
+
+</p>
+
+<h3>Manfaat Diskusi</h3>
+
+<ul>
+
+<li>✅ Menambah pengetahuan.</li>
+
+<li>✅ Melatih keberanian berbicara.</li>
+
+<li>✅ Belajar menghargai pendapat orang lain.</li>
+
+<li>✅ Melatih kerja sama dan musyawarah.</li>
+
+<li>✅ Membantu menemukan solusi terbaik.</li>
+
+</ul>
+
+<h3>Etika Berdiskusi</h3>
+
+<ol>
+
+<li>Berbicara dengan sopan.</li>
+
+<li>Tidak memotong pembicaraan orang lain.</li>
+
+<li>Menghargai setiap pendapat.</li>
+
+<li>Menyampaikan alasan dengan jelas.</li>
+
+<li>Menerima hasil musyawarah dengan lapang dada.</li>
+
+</ol>
+
+</div>
+
+<!-- ===================== KAIDAH BAHASA ===================== -->
+
+<div class="card" id="kaidah">
+
+<h2>✍️ Kaidah Bahasa Indonesia</h2>
+
+<img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1200" alt="Kaidah Bahasa">
+
+<p>
+
+Kaidah bahasa adalah aturan yang digunakan agar penulisan dan penggunaan
+Bahasa Indonesia menjadi benar, jelas, dan mudah dipahami. Dalam kehidupan
+sehari-hari, kita harus menggunakan bahasa yang baik dan benar agar pesan
+yang disampaikan tidak menimbulkan kesalahpahaman.
+
+Materi kaidah bahasa di kelas 6 meliputi penggunaan kata baku, imbuhan,
+kalimat efektif, huruf kapital, tanda baca, serta ejaan sesuai Pedoman Umum
+Ejaan Bahasa Indonesia (PUEBI).
+
+</p>
+
+<h3>Contoh Kata Baku</h3>
+
+<table border="1" width="100%" cellpadding="10">
+
+<tr>
+<th>Kata Tidak Baku</th>
+<th>Kata Baku</th>
+</tr>
+
+<tr>
+<td>ijin</td>
+<td>izin</td>
+</tr>
+
+<tr>
+<td>aktifitas</td>
+<td>aktivitas</td>
+</tr>
+
+<tr>
+<td>resiko</td>
+<td>risiko</td>
+</tr>
+
+<tr>
+<td>apotek</td>
+<td>apotek</td>
+</tr>
+
+<tr>
+<td>praktek</td>
+<td>praktik</td>
+</tr>
+
+</table>
+
+<h3>Kalimat Efektif</h3>
+
+<p>
+
+Kalimat efektif adalah kalimat yang singkat, jelas, tidak bertele-tele,
+dan mudah dipahami pembaca.
+
+Contoh:
+
+❌ Saya pergi ke sekolah untuk belajar pelajaran yang sedang dipelajari.
+
+✅ Saya pergi ke sekolah untuk belajar.
+
+</p>
+
+</div>
+
+<!-- ===================== PROGRESS BELAJAR ===================== -->
+
+<div class="card">
+
+<h2>📊 Progress Belajar</h2>
+
+<p>Progress membaca materi:</p>
+
+<progress id="belajar" value="0" max="100" style="width:100%;height:30px;"></progress>
+
+<br><br>
+
+<button onclick="tambahProgress()">Tambah Progress</button>
+
+<h3 id="persen">0%</h3>
+
+</div>
+
+<!-- ===================== MOTIVASI ===================== -->
+
+<div class="card">
+
+<h2>🌟 Motivasi Belajar</h2>
+
+<p id="motivasi">
+
+Tekan tombol di bawah untuk mendapatkan motivasi belajar.
+
+</p>
+
+<button onclick="motivasi()">Motivasi</button>
+
+</div>let nilaiProgress=0;
+
+function tambahProgress(){
+
+if(nilaiProgress<100){
+
+nilaiProgress+=10;
+
+document.getElementById("belajar").value=nilaiProgress;
+
+document.getElementById("persen").innerHTML=nilaiProgress+"%";
+
+}
+
+}
+
+const kataMotivasi=[
+
+"📚 Belajar hari ini adalah investasi masa depan.",
+
+"🏆 Jangan menyerah sebelum mencoba.",
+
+"🌟 Kesuksesan dimulai dari kemauan untuk belajar.",
+
+"💡 Ilmu adalah harta yang tidak akan habis.",
+
+"🚀 Teruslah belajar agar menjadi pribadi yang lebih baik."
+
+];
+
+function motivasi(){
+
+let acak=Math.floor(Math.random()*kataMotivasi.length);
+
+document.getElementById("motivasi").innerHTML=kataMotivasi[acak];
+
+}/* ========================= */
+/* BAGIAN 5 */
+/* ========================= */
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:.8s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+details{
+margin-top:15px;
+padding:15px;
+background:#f7f7f7;
+border-radius:10px;
+cursor:pointer;
+}
+
+.dark details{
+background:#333;
+}
+
+summary{
+font-weight:bold;
+font-size:18px;
+}
+
+#scrollBar{
+position:fixed;
+top:0;
+left:0;
+height:6px;
+width:0%;
+background:#00c853;
+z-index:99999;
+}
+
+#jam{
+font-size:20px;
+font-weight:bold;
+color:#0066ff;
+text-align:center;
+margin-top:10px;
+}
+
+.dark #jam{
+color:#66ccff;
+}<div id="scrollBar"></div><!-- ================= FAQ ================= -->
+
+<div class="card fade">
+
+<h2>❓ Pertanyaan yang Sering Ditanyakan</h2>
+
+<details>
+<summary>Apa itu teks deskripsi?</summary>
+<p>Teks yang menggambarkan suatu objek secara rinci sehingga pembaca dapat membayangkannya.</p>
+</details>
+
+<details>
+<summary>Apa itu teks observasi?</summary>
+<p>Teks hasil pengamatan yang berdasarkan fakta dan disusun secara sistematis.</p>
+</details>
+
+<details>
+<summary>Apa tujuan teks persuasif?</summary>
+<p>Mengajak atau membujuk pembaca melakukan sesuatu.</p>
+</details>
+
+<details>
+<summary>Apa itu kalimat efektif?</summary>
+<p>Kalimat yang singkat, jelas, dan mudah dipahami.</p>
+</details>
+
+</div>
+
+<!-- ================= JAM ================= -->
+
+<div class="card fade">
+
+<h2>🕒 Jam Digital</h2>
+
+<div id="jam"></div>
+
+</div>/* ========================= */
+/* BAGIAN 5 */
+/* ========================= */
+
+// Progress Bar Scroll
+
+window.addEventListener("scroll",function(){
+
+let tinggi=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+
+let posisi=document.documentElement.scrollTop;
+
+let persen=(posisi/tinggi)*100;
+
+document.getElementById("scrollBar").style.width=persen+"%";
+
+});
+
+// Animasi Card
+
+const semua=document.querySelectorAll(".fade");
+
+function animasi(){
+
+semua.forEach(function(e){
+
+let atas=e.getBoundingClientRect().top;
+
+if(atas<window.innerHeight-100){
+
+e.classList.add("show");
+
+}
+
+});
+
+}
+
+window.addEventListener("scroll",animasi);
+
+animasi();
+
+
+// Jam Digital
+
+function jam(){
+
+let d=new Date();
+
+let h=String(d.getHours()).padStart(2,"0");
+
+let m=String(d.getMinutes()).padStart(2,"0");
+
+let s=String(d.getSeconds()).padStart(2,"0");
+
+document.getElementById("jam").innerHTML=h+":"+m+":"+s;
+
+}
+
+setInterval(jam,1000);
+
+jam();
